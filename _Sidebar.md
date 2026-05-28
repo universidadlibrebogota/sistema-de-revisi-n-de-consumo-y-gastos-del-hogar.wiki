@@ -10,15 +10,16 @@
 ---
 
 ### 🖥️ Diseño
-- [Base de Datos](Base-de-Datos)
-- [Arquitectura](Arquitectura)
-- [Frontend](Frontend)
+
+* [Diagrama de Clases](Diagrama-de-Clases)
+* [Diagrama de Secuencia](Diagrama-de-Secuencia)
+* [Diagrama de Estados](Diagrama-de-Estados)
+* [Base de Datos](Base-de-Datos)
+* [Arquitectura](Arquitectura)
+
 
 ---
 
-### 📈 Reportes
-- [Gráficos](Graficos)
-- [Estadísticas](Estadisticas)
 
 ---
 

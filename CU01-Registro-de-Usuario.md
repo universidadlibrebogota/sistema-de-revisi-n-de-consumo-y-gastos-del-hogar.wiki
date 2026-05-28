@@ -2,29 +2,24 @@
 | Campo | Información |
 | :--- | :--- |
 | **Actor** | Usuario |
-| **Nombre** | Registrar gasto |
-| **Descripción** | Permite al usuario registrar un gasto del hogar especificando la categoría, el valor y la fecha, para llevar un control de sus consumos. |
-| **Datos entrada** | Categoría del gasto, valor, fecha. |
-| **Datos salida** | Confirmación de registro exitoso del gasto. |
-| **Requerimiento** | RQ-03 |
-| **Precondiciones** | El usuario debe haber iniciado sesión en el sistema. |
-| **Postcondiciones** | El gasto queda almacenado en la base de datos y disponible para análisis y reportes. |
-
----
+| **Nombre** | Registrar usuario |
+| **Descripción** | Permite al usuario registrarse en el sistema para acceder a la plataforma. |
+| **Datos entrada** | Nombre, correo, contraseña. |
+| **Datos salida** | Confirmación de registro exitoso. |
+| **Requerimiento** | RQ-01 |
+| **Precondiciones** | Ninguna |
+| **Postcondiciones** | Usuario registrado en el sistema |
 
 ## Flujo
 | Actor | Sistema |
 | :--- | :--- |
-| 1. Selecciona "Registrar gasto" | |
-| 2. Ingresa los datos del gasto (categoría, valor, fecha) | |
-| | 3. Valida que los datos sean correctos. |
-| | 4. Almacena el gasto en la base de datos. |
-| | 5. Muestra confirmación de registro exitoso. |
-
----
+| 1. Selecciona "Registrarse" | |
+| 2. Ingresa datos | |
+| | 3. Valida datos |
+| | 4. Guarda usuario |
+| | 5. Confirma registro |
 
 ## Excepciones
 | Paso | Solución |
 | :--- | :--- |
-| 3. Datos incompletos o inválidos | El sistema muestra un mensaje de error y solicita corregir la información. |
-| 4. Error al guardar en base de datos | El sistema notifica al usuario y no registra el gasto. |
+| 3. Datos inválidos | Mostrar error |

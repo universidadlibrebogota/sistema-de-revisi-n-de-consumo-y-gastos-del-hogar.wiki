@@ -16,3 +16,9 @@
 | 1. Solicita historial | |
 | | 2. Consulta BD |
 | | 3. Muestra resultados |
+
+## Excepciones
+| Paso | Solución |
+| :--- | :--- |
+| 2. No existen registros | El sistema muestra mensaje "No hay datos disponibles". |
+| 2. Error en la consulta | El sistema notifica error al usuario. |

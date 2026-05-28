@@ -13,7 +13,7 @@ Esta matriz relaciona las Historias de Usuario con su estimación en puntos (PU)
 | **[HU007](HU007)** | Generación de Alertas de Consumo | M | Alta | [cristiancabrera](https://github.com/cristianc3005-sketch) |
 | **[HU008](HU008)** | Definición de Presupuestos por Categoría | M | Media | [cristiancabrera](https://github.com/cristianc3005-sketch) |
 | **[HU009](HU009)** | Recomendaciones Inteligentes de Ahorro | L | Media | [cristiancabrera](https://github.com/cristianc3005-sketch) |
-| **[HU010](HU010** | Registro de Ingresos y Balance Financiero | M | Media | [cristiancabrera](https://github.com/cristianc3005-sketch) |
+| **[HU010](HU010)** | Registro de Ingresos y Balance Financiero | M | Media | [cristiancabrera](https://github.com/cristianc3005-sketch) |
 
 ---
 

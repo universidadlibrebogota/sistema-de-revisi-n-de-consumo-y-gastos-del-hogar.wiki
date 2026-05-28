@@ -16,3 +16,8 @@
 | 1. Selecciona periodo | |
 | | 2. Procesa datos |
 | | 3. Genera gráficos |
+## Excepciones
+| Paso | Solución |
+| :--- | :--- |
+| 2. No hay datos suficientes | El sistema notifica que no se pueden generar gráficos. |
+| 3. Error en generación de gráfico | El sistema muestra mensaje de error. |

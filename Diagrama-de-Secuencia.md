@@ -5,7 +5,7 @@ El sistema **Sistema de Monitoreo de Consumo y Gastos del Hogar** sigue una arqu
 ## Diagrama de Secuencia
 A continuación se presenta el diagrama de secuencia que describe la interacción entre el usuario, la aplicación, la base de datos y el motor de análisis del sistema durante el proceso de registro y análisis de gastos.
 
-![Diagrama de Secuencia](Diagrama20secuencia.pdf)
+[Ver Diagrama de Secuencia](Diagrama20secuencia.pdf)
 
 ---
 

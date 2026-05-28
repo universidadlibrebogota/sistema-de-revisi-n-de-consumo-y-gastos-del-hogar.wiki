@@ -16,3 +16,8 @@
 | | 1. Analiza datos |
 | | 2. Compara históricos |
 | | 3. Detecta anomalías |
+
+## Excepciones
+| Paso | Solución |
+| :--- | :--- |
+| 1. No hay datos históricos | El sistema no realiza análisis. |

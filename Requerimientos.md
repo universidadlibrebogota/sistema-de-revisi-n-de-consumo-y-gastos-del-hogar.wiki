@@ -16,4 +16,3 @@ Esta tabla consolida los requisitos del sistema de monitoreo de consumo del hoga
 | **RQ-10** | Como usuario, deseo registrar ingresos adicionales para poder calcular mi balance financiero (ingresos vs gastos) y tener una visión completa de mi economía. | Usuario | Usuario final |
 | **RQ-11** | Como usuario, deseo comparar mis gastos entre diferentes meses para identificar tendencias de consumo y oportunidades de ahorro. | Sistema | Usuario final |
 | **RQ-12** | Como usuario, deseo exportar mis reportes de consumo en formatos como PDF o Excel para compartirlos o analizarlos externamente. | Sistema | Usuario final |
-``

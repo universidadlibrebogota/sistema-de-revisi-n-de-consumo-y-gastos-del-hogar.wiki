@@ -11,7 +11,6 @@
 
 ### 🖥️ Diseño
 
-* [Diagrama de Clases](Diagrama-de-Clases)
 * [Diagrama de Secuencia](Diagrama-de-Secuencia)
 * [Diagrama de Estados](Diagrama-de-Estados)
 * [Base de Datos](Base-de-Datos)

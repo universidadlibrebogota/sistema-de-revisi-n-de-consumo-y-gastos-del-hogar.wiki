@@ -27,7 +27,7 @@ El sistema maneja el flujo de los datos de consumo a través de diferentes estad
 
 <!-- Aquí debes pegar tu imagen -->
 
-![Diagrama de Estados](AQUI_PEGA_EL_LINK_DE_TU_IMAGEN)
+[Ver Diagrama de Estado](Diagrama20estado.pdf)
 
 ---
 

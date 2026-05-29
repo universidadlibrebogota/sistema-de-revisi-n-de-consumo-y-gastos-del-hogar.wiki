@@ -1,0 +1,1 @@
+![Diagrama](https://github.com/universidadlibrebogota/sistema-de-revision-de-consumo-y-gastos-del-hogar/blob/main/images/diagrama-secuencia.png)
